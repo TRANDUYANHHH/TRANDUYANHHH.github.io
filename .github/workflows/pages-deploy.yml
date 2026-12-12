@@ -31,7 +31,14 @@ jobs:
       - name: Read GitHub Pages settings
         id: pages
         uses: actions/configure-pages@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 'lts/*'
 
+      - name: Build Chirpy assets
+        run: |
+          npm ci
+          npm run build
       - name: Build Jekyll site
         env:
           JEKYLL_ENV: production
