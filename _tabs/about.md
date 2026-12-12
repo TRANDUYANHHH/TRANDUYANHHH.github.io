@@ -1,8 +1,12 @@
 ---
-# the default layout is 'page'
 icon: fas fa-info-circle
 order: 4
 ---
 
-> Add Markdown syntax content to file `_tabs/about.md`{: .filepath } and it will show up on this page.
-{: .prompt-tip }
+Hey, I’m Duy Anh! 👋
+
+I’m learning a little every day to become a pentester—hopefully before AI takes my future job. 😄
+
+This is my little corner of the internet where I share lab write-ups, notes on what I’m learning, and the occasional “wait, that actually worked?” moment.
+
+Thanks for stopping by!
