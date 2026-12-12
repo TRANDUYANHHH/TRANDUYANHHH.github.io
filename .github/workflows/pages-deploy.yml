@@ -50,9 +50,18 @@ jobs:
 
       - name: Verify built site and browser scripts
         run: |
-          test -s _site/index.html
-          test -s _site/assets/css/style.css
-          test -s _site/assets/js/dist/home.min.js
+          missing=0
+          for file in \
+            _site/index.html \
+            _site/assets/css/jekyll-theme-chirpy.css \
+            _site/assets/js/dist/home.min.js
+          do
+            if [ ! -s "$file" ]; then
+              echo "::error::File is missing or empty: $file"
+              missing=1
+            fi
+          done
+          exit "$missing"
 
       - uses: actions/upload-pages-artifact@v4
         with:
