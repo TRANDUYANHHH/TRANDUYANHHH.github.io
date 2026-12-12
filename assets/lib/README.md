@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Static assets (libraries/plugins/web-fonts) required by the [_Chirpy_][chirpy] based website to run. It provides the opportunity to choose self-host assets in production or development mode.
+Static assets (libraries/plugins/web-fonts) required to run [_Chirpy_][chirpy]-based websites. It allows you to self-host assets in either production or development mode.
 
 ## Usage
 
@@ -41,38 +41,35 @@ Static assets (libraries/plugins/web-fonts) required by the [_Chirpy_][chirpy] b
   ```diff
   steps:
     - name: Checkout
-      uses: actions/checkout@v2
+      uses: actions/checkout@v{X}
       with:
   +     submodules: true
   ```
 
 ## Versions
 
-| Dependency                                   |         Version |
-|:---------------------------------------------|----------------:|
-| [Bootstrap][bootstrap]                       |           5.2.3 |
-| [Clipboard][clipboard]                       |          2.0.11 |
-| [Day.js][dayjs]                              |          1.11.7 |
-| [Font Awesome Free][fontawesome]             |           6.4.0 |
-| [jQuery][jquery]                             |           3.7.0 |
-| [Lazysizes][lazysizes]                       |           5.3.2 |
-| [Magnific Popup][magnific-popup]             |           1.1.0 |
-| [Mermaid][mermaid]                           |           9.4.3 |
-| [Simple-Jekyll-Search][simple-jekyll-search] |          1.10.0 |
-| [Tocbot][tocbot]                             |          4.21.0 |
+| Dependency                                               |   Version |
+| :------------------------------------------------------- | --------: |
+| [Font Awesome Free][fontawesome]                         |   `7.2.0` |
+| [Clipboard][clipboard]                                   |  `2.0.11` |
+| [Day.js][dayjs]                                          | `1.11.21` |
+| [GLightbox][glightbox]                                   |   `3.3.1` |
+| [Loading-attribute-polyfill][loading-attribute-polyfill] |   `2.1.1` |
+| [MathJax][mathjax]                                       |   `4.1.2` |
+| [Mermaid][mermaid]                                       | `11.15.0` |
+| [Simple-Jekyll-Search][simple-jekyll-search]             |  `1.10.0` |
+| [Tocbot][tocbot]                                         |  `4.36.8` |
 
-
-[assets]: https://github.com/cotes2020/chirpy-static-assets
 [chirpy]: https://github.com/cotes2020/jekyll-theme-chirpy
 
 <!-- deps -->
-[bootstrap]: https://www.jsdelivr.com/package/npm/bootstrap
+
+[fontawesome]: https://fontawesome.com/download
 [clipboard]: https://www.jsdelivr.com/package/npm/clipboard
 [dayjs]: https://www.jsdelivr.com/package/npm/dayjs
-[fontawesome]: https://fontawesome.com/download
-[jquery]: https://www.jsdelivr.com/package/npm/jquery
-[lazysizes]: https://www.jsdelivr.com/package/npm/lazysizes
-[magnific-popup]: https://www.jsdelivr.com/package/npm/magnific-popup
+[glightbox]: https://www.jsdelivr.com/package/npm/glightbox
+[loading-attribute-polyfill]: https://www.jsdelivr.com/package/npm/loading-attribute-polyfill
+[mathjax]: https://www.jsdelivr.com/package/npm/mathjax
 [mermaid]: https://www.jsdelivr.com/package/npm/mermaid
 [simple-jekyll-search]: https://www.jsdelivr.com/package/npm/simple-jekyll-search
 [tocbot]: https://www.jsdelivr.com/package/npm/tocbot
